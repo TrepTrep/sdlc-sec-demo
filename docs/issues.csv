@@ -1,0 +1,12 @@
+ID,Risk,Observation,Plan,Owner,Target,Fix,Acceptance,Status
+SEC-01,R1,SQL assembled from q,Use placeholders and hide query,Dev,24h,64bb06f,B608 absent + D05 + literal test,Closed local
+SEC-02,R2,Raw markup in echo,Autoescape HTML and enforce CSP,Dev,7d,64bb06f,D06 + D02,Closed local
+SEC-03,R3,Clear passwords and no limit,Derive unique salted hashes and throttle failures,Dev,24h,64bb06f,A1 A2 + different_salts + limit_and_expiry,Closed local
+SEC-04,R4,Flask advisory,Pin fixed runtime and retest,DevOps,30d,64bb06f,sca.json 7 packages with zero known matches,Closed local
+SEC-05,R5,Default keys and debugger,Remove insecure runtime defaults and require key,DevOps,24h,64bb06f,A4 + B201 B104 absent,Closed local
+SEC-06,R6,Unprotected forms and no logout,Use CSRF secure cookie and logout,Dev,7d,64bb06f,D02 D03 D09-D14 + own_profile_only,Closed local
+SEC-07,R7,Unbounded input and database reset,Set limits and non-destructive init,Dev,24h,64bb06f,A3 D07 D08 D15 + preserve_legacy_db,Closed local
+SEC-08,R8,No authentication audit,Record event type and time,Dev,7d,64bb06f,A5 + limit_and_expiry,Closed local
+SEC-09,R3,In-memory counter is per process,Introduce shared limiter and load test before scaling,DevOps,Before scaling,,Two workers share a timed limit,Open
+SEC-10,R6,No server-side session revocation,Introduce server-side revocation for remote access,Dev,Before external access,,Invalidate every copy after logout,Open
+SEC-11,R8,Individual local review only,Run protected CI and independent QA review,Owner,Before release,,Retained artifacts and independent sign-off,Open

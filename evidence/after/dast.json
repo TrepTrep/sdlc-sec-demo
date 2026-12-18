@@ -1,0 +1,119 @@
+{
+  "utc": "2026-12-18T11:53:37.508006+00:00",
+  "python": "3.12.16",
+  "flask": "3.1.3",
+  "werkzeug": "3.1.9",
+  "curl": "curl 8.14.1 (x86_64-pc-linux-gnu) libcurl/8.14.1 OpenSSL/3.5.10 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.64.0 nghttp3/1.8.0 librtmp/2.3 OpenLDAP/2.6.10",
+  "results": [
+    {
+      "id": "D01",
+      "test": "GET /",
+      "severity": "Low",
+      "observed": 200,
+      "pass": true
+    },
+    {
+      "id": "D02",
+      "test": "Заголовки захисту /",
+      "severity": "Medium",
+      "observed": "4/4",
+      "pass": true
+    },
+    {
+      "id": "D03",
+      "test": "Профіль гостя",
+      "severity": "High",
+      "observed": "302 /login",
+      "pass": true
+    },
+    {
+      "id": "D04",
+      "test": "Пошук допису Welcome",
+      "severity": "Low",
+      "observed": 200,
+      "pass": true
+    },
+    {
+      "id": "D05",
+      "test": "SQL приховано у відповіді",
+      "severity": "Medium",
+      "observed": "no SQL",
+      "pass": true
+    },
+    {
+      "id": "D06",
+      "test": "Екранування тексту /echo",
+      "severity": "High",
+      "observed": "text",
+      "pass": true
+    },
+    {
+      "id": "D07",
+      "test": "/search — 121 символів",
+      "severity": "Low",
+      "observed": 400,
+      "pass": true
+    },
+    {
+      "id": "D08",
+      "test": "/echo — 257 символів",
+      "severity": "Low",
+      "observed": 400,
+      "pass": true
+    },
+    {
+      "id": "D09",
+      "test": "CSRF у формі входу",
+      "severity": "Medium",
+      "observed": "present",
+      "pass": true
+    },
+    {
+      "id": "D10",
+      "test": "POST без CSRF відхилено",
+      "severity": "Medium",
+      "observed": 400,
+      "pass": true
+    },
+    {
+      "id": "D11",
+      "test": "Вхід тестового користувача",
+      "severity": "High",
+      "observed": "302 /profile",
+      "pass": true
+    },
+    {
+      "id": "D12",
+      "test": "Атрибути сесії",
+      "severity": "Medium",
+      "observed": [
+        "Secure",
+        "HttpOnly",
+        "SameSite=Lax"
+      ],
+      "pass": true
+    },
+    {
+      "id": "D13",
+      "test": "Профіль власника",
+      "severity": "High",
+      "observed": 200,
+      "pass": true
+    },
+    {
+      "id": "D14",
+      "test": "Вихід та повторний доступ",
+      "severity": "Medium",
+      "observed": "302 / 302",
+      "pass": true
+    },
+    {
+      "id": "D15",
+      "test": "Ліміт тіла 8 КіБ",
+      "severity": "Low",
+      "observed": 413,
+      "pass": true
+    }
+  ],
+  "failed": 0
+}

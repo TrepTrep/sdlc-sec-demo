@@ -1,0 +1,12 @@
+test_different_salts (test_security.Controls.test_different_salts) ... ok
+test_echo_boundary (test_security.Controls.test_echo_boundary) ... ok
+test_limit_and_expiry (test_security.Controls.test_limit_and_expiry) ... ok
+test_own_profile_only (test_security.Controls.test_own_profile_only) ... [2026-12-18 13:53:38,964] INFO in app: auth.success ts=1797594818
+ok
+test_preserve_legacy_db (test_security.Controls.test_preserve_legacy_db) ... ok
+test_search_literal_and_bound (test_security.Controls.test_search_literal_and_bound) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.443s
+
+OK
