@@ -5,7 +5,17 @@
 
 Навчальний вебзастосунок на Flask і SQLite. У репозиторії збережено виправлену версію, тести й докази локальної перевірки. Сервіс працює лише на 127.0.0.1 із тимчасовими даними під час перевірки.
 
-## Результати перевірки
+## GitHub Actions
+
+[Успішний запуск № 1](https://github.com/TrepTrep/sdlc-sec-demo/actions/runs/50295347318) для [коміту b5fd43d](https://github.com/TrepTrep/sdlc-sec-demo/commit/b5fd43d7f320e3686b19ddc6171e2929be45008a) перевірив код, залежності, HTTPS і роботу з базою даних. Усі 26 тестів пройдено. [Завантажити артефакт](https://github.com/TrepTrep/sdlc-sec-demo/actions/runs/50295347318/artifacts/17226286959) можна до 01.01.2027, увійшовши в GitHub.
+
+[Збережена копія результатів CI](evidence/ci/run-1/) містить усі сім файлів артефакту. Окремі протоколи можна відкрити без завантаження ZIP.
+
+- [SAST — Bandit](evidence/ci/run-1/bandit.json)
+- [DAST — перевірки HTTPS](evidence/ci/run-1/dast.json)
+- [Залежності](evidence/ci/run-1/sca.json), [дані](evidence/ci/run-1/data.json), [регресійні тести](evidence/ci/run-1/tests.txt)
+
+## Результати локальної перевірки
 
 | Метод | До змін | Після змін |
 |---|---|---|
